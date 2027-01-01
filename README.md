@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; every forged-word citizen descends from it.
 - **Opposite number:** **verisleight** — deception made of *real* truth-content arranged to mislead; veriseem is its empty twin, truth-seeming with no truth-content at all.
 - **Stands with:** **Asha's vigilance** — the watch whose chain must detect both verisleight (truth deployed to deceive, caught by structure-check) and veriseem (truth-seeming without truth, caught by substance-check).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
